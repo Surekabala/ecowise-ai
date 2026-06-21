@@ -1,8 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /auth
-Disallow: /dashboard
-Disallow: /calculator
-Disallow: /goals
-Disallow: /insights
-Disallow: /profile

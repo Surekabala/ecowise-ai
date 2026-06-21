@@ -1,8 +1,0 @@
-# CarbonWise AI
-
-> AI-powered carbon footprint tracking and reduction platform with gamified sustainability goals.
-
-CarbonWise AI helps users calculate, track, analyze, and reduce their personal carbon footprint using AI-powered recommendations, scientifically-grounded emission factors, and gamified eco-rewards.
-
-## Pages
-- [Home](/): Product overview and sign-up
